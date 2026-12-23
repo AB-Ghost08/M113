@@ -1,9 +1,7 @@
-chaine = input("Entrer une chaîne de caractères : ")
-caractere = input("Entrer un caractère : ")
+chaine = input("Donner une chaîne : ")
+inverse = ""
 
-nombre = 0
-for lettre in chaine:
-    if lettre == caractere:
-        nombre += 1
+for c in chaine:
+    inverse = c + inverse
 
-print("Le caractère", caractere, "apparaît", nombre, "fois dans la chaîne.")
+print("Inverse :", inverse)
